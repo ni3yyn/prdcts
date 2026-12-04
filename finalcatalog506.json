@@ -66964,7 +66964,8 @@
     "quantity": "50 ml",
     "price": null,
     "targetTypes": [
-      "بشرة مختلطة"
+      "بشرة جافة",
+      "بشرة عادية"
     ],
     "marketingClaims": [
       "مرطب للبشرة"
@@ -67816,6 +67817,109 @@
     ],
     "marketingClaims": [
       "مرطب للبشرة"
+    ]
+  },
+  {
+    "id": "DZ-HSE-SWA-002",
+    "brand": "Swalis",
+    "name": "مصل معالج لجميع انواع الشعر",
+    "image": "https://res.cloudinary.com/ddezg61vu/image/upload/v1792526184/prjnvzt6tqwvavuworzs.jpg",
+    "ingredients": "Cyclopentasiloxane, Dimethicone, Dimethiconol, Methyl Trimethicone, Garlic Extract",
+    "country": "Algeria",
+    "category": {
+      "id": "hair_serum",
+      "label": "سيروم للشعر",
+      "icon": "spray-can"
+    },
+    "quantity": "90 ml",
+    "price": {
+      "min": 400,
+      "max": null,
+      "currency": "DZD"
+    },
+    "targetTypes": [],
+    "marketingClaims": [
+      "مكافحة التجعد",
+      "تنعيم الشعر",
+      "تغذية الشعر"
+    ]
+  },
+  {
+    "id": "DZ-SUN-CALL-001",
+    "brand": "CALLIDERM",
+    "name": "ECRAN TOTAL PROTECT SPF 50",
+    "image": "https://res.cloudinary.com/ddezg61vu/image/upload/v1796101686/mlgfb9llqftjylvbo2if.jpg",
+    "ingredients": "Aqua, Cetearyl Alcohol, Isopropyl Myristate, Glyceryl Stearate, Glycerin, Butyrospermum Parkii Butter, Ceteareth-20, Ethylhexyl Methoxycinnamate, Dibutyl Adipate, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Coco-Caprylate, Sulfonic Acid, Undecane, Tridecane, Niacinamide, Oleic Acid, Zinc Oxide, Prunus Amygdalus Dulcis Oil, Cocos Nucifera Oil, Tocopherol, Parfum, Phenoxyethanol",
+    "country": "Algeria",
+    "category": {
+      "id": "sunscreen",
+      "label": "واقي شمس",
+      "icon": "sun"
+    },
+    "quantity": "50 ml",
+    "price": {
+      "min": 800,
+      "max": null,
+      "currency": "DZD"
+    },
+    "targetTypes": [
+      "بشرة عادية"
+    ],
+    "marketingClaims": [
+      "حماية من الشمس",
+      "مرطب للبشرة",
+      "مضاد للأكسدة"
+    ]
+  },
+  {
+    "id": "DZ-LOT-BIOLI-002",
+    "brand": "BIOLÍLA",
+    "name": "CRÈME DE JOUR",
+    "image": "https://res.cloudinary.com/ddezg61vu/image/upload/v1796315161/sxejltpm8atihu0w501m.jpg",
+    "ingredients": "water, cetearyl alcohol, Ceteareth 20, Xylitylglucoside, Anhydroxylitol, Xylitol, Xanthan Gum, Allantoin, Cyclopentasiloxane, helianthus annuus seed oil, Simmondsia chinensis seed oil, Tocopheryl acetate, Sodium benzoate, Potassium sorbate, Fragrance.",
+    "country": "Algeria",
+    "category": {
+      "id": "lotion_cream",
+      "label": "مرطب",
+      "icon": "hand-holding-water"
+    },
+    "quantity": "50ml ml",
+    "price": {
+      "min": 45,
+      "max": null,
+      "currency": "DZD"
+    },
+    "targetTypes": [],
+    "marketingClaims": [
+      "مرطب للبشرة"
+    ]
+  },
+  {
+    "id": "DZ-CLE-HEL-001",
+    "brand": "Helenvita",
+    "name": "Acnormal Gel Nettoyant",
+    "image": "https://res.cloudinary.com/ddezg61vu/image/upload/v1794170001/vibiyeojb2jxo6iure8i.jpg",
+    "ingredients": "Aqua, Cocamidopropyl Betaine, Sodium Lauryl Sulfoacetate, Coco-Glucoside Tartrate, Sodium Lauroyl Sarcosinate, Betaine, Phenoxyethanol, Aloe Barbadensis Leaf Juice, Panthenol, Capryloyl Glycine, Parfum, Benzyl Alcohol, PEG-120 Methyl Glucose Dioleate, Salicylic Acid, Sodium Hydroxide, Allantoin, Ethylhexylglycerin, Tetrasodium Glutamate Diacetate, Hydrolyzed Algin, Zinc Sulfate",
+    "country": "Algeria",
+    "category": {
+      "id": "cleanser",
+      "label": "غسول وجه",
+      "icon": "soap"
+    },
+    "quantity": "150 ml",
+    "price": {
+      "min": 1900,
+      "max": null,
+      "currency": "DZD"
+    },
+    "targetTypes": [
+      "بشرة دهنية",
+      "بشرة معرضة للحبوب"
+    ],
+    "marketingClaims": [
+      "للبشرة الدهنية",
+      "تنظيف عميق",
+      "مضاد لحب الشباب"
     ]
   }
 ]
